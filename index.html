@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Pop Denis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Pop Denis Gabriel</h1> <p>Email: poppy@utcluj.com</p>
+    </header>
+
+    <section id="hardware">
+        <h2>Specificații tehnice ale stației principale de lucru</h2>
+        <table>
+            <tr>
+                <th>Denumire componenta</th>
+                <th>Producător</th>
+                <th>Parametri</th>
+            </tr>
+            <tr>
+                <td>Procesor</td>
+                <td>Intel/AMD</td>
+                <td>3.5 GHz, 8 nuclee</td>
+            </tr>
+            </table>
+    </section>
+
+    <section id="retea">
+        <h2>Structura rețelei personale și accesul la internet</h2>
+        <div class="img-container">
+            <img src="diagrama_retea.jpg" alt="Diagrama Retea" id="retea-img">
+        </div>
+        <h3>Caracteristicile conexiunii la rețea</h3>
+        <ul>
+            <li>Adresa MAC: 00-00-00-00-00-00</li>
+            <li>Adresa IP: 192.168.x.x</li>
+            <li>Debit download: 500 Mbps</li>
+            <li>Debit upload: 200 Mbps</li>
+        </ul>
+    </section>
+
+    <section id="monitorizare" ondblclick="startSlideshow()">
+        <h2>Monitorizare resurse</h2>
+        <div id="slideshow-container">
+            <img src="1.png" class="monitor-img" alt="CPU Usage">
+            <img src="2.png" class="monitor-img" style="display:none" alt="RAM Usage">
+            <img src="3.jpg" class="monitor-img" style="display:none" alt="Disk Usage">
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
